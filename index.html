@@ -1,0 +1,48 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>捏指花园 · Pinch Garden</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body class="theme-day">
+
+  <video id="camera" autoplay playsinline muted></video>
+  <canvas id="stage"></canvas>
+
+  <header class="hud" hidden>
+    <div class="hud-panel progress-panel">
+      <div class="panel-title">捏指花园</div>
+      <div class="progress-row">
+        <span class="dot dot--grass"></span><span class="progress-label">草 · 左手</span>
+        <span class="bar"><i id="grass-bar"></i></span><b id="grass-pct">0%</b>
+      </div>
+      <div class="progress-row">
+        <span class="dot dot--flower"></span><span class="progress-label">花 · 右手</span>
+        <span class="bar"><i id="flower-bar"></i></span><b id="flower-pct">0%</b>
+      </div>
+    </div>
+    <div class="hud-panel hud-actions">
+      <button id="btn-theme" title="切换日/夜主题">🌙 夜光</button>
+      <button id="btn-mute" title="静音">🔊</button>
+      <button id="btn-reset" title="清空花园重新种">重置花园</button>
+    </div>
+  </header>
+
+  <div id="hint" class="hint" hidden></div>
+
+  <div id="overlay" class="overlay">
+    <div class="overlay-card">
+      <div class="overlay-emoji">🌸🤏🌱</div>
+      <h1>捏指花园</h1>
+      <p>对着摄像头，捏一捏拇指和食指指尖——<br />左手长草、右手开花，捏住不放就一直长，<br />每株花草都会弹出一个音符。</p>
+      <button id="btn-start" class="primary">开启摄像头</button>
+      <button id="btn-mouse" class="ghost">没有摄像头？用鼠标玩</button>
+      <p class="overlay-status" id="overlay-status"></p>
+    </div>
+  </div>
+
+  <script type="module" src="js/main.js"></script>
+</body>
+</html>
